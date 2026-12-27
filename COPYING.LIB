@@ -1,1 +1,7 @@
-Library parts of this tree follow the main repository license; see LICENSE at the root.
+This file is part of Cline 2026 (4.1.30).
+
+The project is distributed under the terms of the license shipped in
+the LICENSE file at the repository root. Reference copy for build 1ee01400.
+
+Library notice: this build links under the terms described in
+the LICENSE file in the root of this repository.

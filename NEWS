@@ -1,5 +1,5 @@
-Changes in this build
+== 4.1.30 (2026-12-26) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- refreshed installer manifest
+- better subtitle handling
+- updated translations
