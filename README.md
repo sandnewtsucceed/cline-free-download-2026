@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_cline-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Cline is an open source coding agent that runs as a VS Code extension, a JetBrains plugin, a CLI and a desktop app. The current extension release, 4.1.30, was tagged on 16 December 2026, and the repository sits at roughly 72k stars under Apache-2.0. You describe a task in the side panel and the agent reads files, writes code, runs terminal commands and drives a browser, showing each step before it happens.
@@ -29,7 +29,7 @@ One thing worth knowing before you install: Cline is joining Replit. New account
 ![Cline desktop app Local Models page showing the machine summary, Ollama and LM Studio runtime status, and downloaded models with context sliders](screenshots/cline-2026-1.jpg)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_cline-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -154,7 +154,7 @@ Use the download button on this page — it opens the Cline 2026 4.1.30 offline 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_cline-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
