@@ -34,7 +34,6 @@ One thing worth knowing before you install: Cline is joining Replit. New account
 
 ## Features
 
-
 - **Per-action approval:** File edits open as diffs and commands show the exact line before it runs. You can approve each step, reject it, or send a correction in the chat instead of accepting. Auto-approve can be granted per action type, with a separate YOLO mode for people who want no prompts at all.
 - **Plan and Act modes:** Plan Mode reads the project and proposes an approach without touching files. Act Mode writes the change and runs it. Switching is a tab above the chat box, and the planning step keeps long tasks from drifting off the request.
 - **Checkpoints:** Cline snapshots the workspace as it works, so a task that goes sideways can be rolled back to the state before a specific step instead of resetting the whole repository.
@@ -148,7 +147,6 @@ Use the download button on this page — it opens the Cline 2026 4.1.30 offline 
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -156,9 +154,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_cline-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: cline 2026 · cline 2026 free download · cline 2026 full version · cline 2026 offline installer · cline 2026 windows 11 · cline 2026 windows 10 · cline 2026 setup · cline 2026 x64*
 
 ## Credits
 
